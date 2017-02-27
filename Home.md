@@ -1,4 +1,4 @@
-# Welcome to OntoSpy's documentation!
+## Welcome to OntoSpy's documentation!
 
 OntoSpy is a lightweight Python library and command line tool for inspecting and visualizing vocabularies encoded in the [RDF family of languages](https://en.wikipedia.org/wiki/Resource_Description_Framework) . 
 
@@ -7,6 +7,7 @@ Quick Links:
 - Github: https://github.com/lambdamusic/ontospy
 - CheeseShop: https://pypi.python.org/pypi/ontospy 
 - Homepage: http://www.michelepasin.org/projects/ontospy
+- Video: https://vimeo.com/169707591
 
 
 > Warning: This documentation is still in draft mode.
@@ -35,10 +36,6 @@ Here are some reasons why you should use it:
 
 
 ## Quick example
-
-Here's how it works from the command line ([video link](https://vimeo.com/169707591>)):
-
-<iframe src="https://player.vimeo.com/video/169707591" width="640" height="360" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
 
 If used as a Python package, the basic workflow is the following: load a graph by instantiating the ``Ontospy`` class with a file containing RDFS, OWL or SKOS definitions; you get back an object that lets you interrogate the ontology. That's all!
 
