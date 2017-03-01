@@ -8,6 +8,7 @@ Quick Links:
 - CheeseShop: https://pypi.python.org/pypi/ontospy 
 - Homepage: http://www.michelepasin.org/projects/ontospy
 - Video: https://vimeo.com/169707591
+- Example documentation: http://www.michelepasin.org/support/ontospy-examples/index.html
 
 
 > Warning: This documentation is still in draft mode.
