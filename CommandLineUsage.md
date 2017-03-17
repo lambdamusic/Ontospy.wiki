@@ -51,6 +51,9 @@ Options:
 
 Just calling `ontospy` without any argument has the effect of listing out all RDF models saved in the local library. The first time you run it, there are none obviously so you might want to run the `ontospy -b` option to get started.
 
+> Note
+You can pass the Ontospy command either a single file or a folder path. In the second case it’ll try to load any RDF file found in that path (recursively). For example, the second option can be handy if you have a knowledge model which is split into multiple files.
+
 Alternatively, you can also pass a valid graph URI as an argument to the `ontospy` command in order to print out useful ontology information:
 
 ```
@@ -149,9 +152,6 @@ dc:title
 Time:      3.42s
 ```
 
-> Note
-You can pass the Ontospy command either a single file or a folder path. In the second case it’ll try to load any RDF file found in that path (recursively). For example, the second option can be handy if you have a knowledge model which is split into multiple files.
-
 
 ### The ontospy-shell command
 
@@ -202,6 +202,6 @@ Options:
   -h, --help             Show this message and exit.
 ```
 
-For some examples of what the outputs of this command are, please see this link:
+For some examples of what the outputs visualizations look like, please see this link:
 
 http://www.michelepasin.org/support/ontospy-examples/index.html
