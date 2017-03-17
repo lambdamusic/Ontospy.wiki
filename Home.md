@@ -29,7 +29,7 @@ OntoSpy will attempt to extract and print out any ontology-related information c
 
 Many other options are available, in particular OntoSpy allows to load/save ontologies from/to a local repository so that they can be cached and quickly reloaded for inspection later on. All without leaving your terminal window!
 
-![OntospyVideo](./wiki/images/ontospyvideo.jpg)
+[![OntospyVideo](./wiki/images/ontospyvideo.jpg)](https://vimeo.com/169707591)
 
 ## Is OntoSpy for me?
 
