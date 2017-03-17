@@ -1,5 +1,3 @@
-# Command Line Usage
-
 This page shows how to use Ontospy from the command line.
 
 These are the commands available:
