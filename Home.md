@@ -1,36 +1,43 @@
 ## Welcome to OntoSpy's documentation!
 
-OntoSpy is a lightweight Python library and command line tool for inspecting and visualizing vocabularies encoded in the [RDF family of languages](https://en.wikipedia.org/wiki/Resource_Description_Framework) . 
+OntoSpy is a lightweight Python library and command line tool for inspecting and visualizing vocabularies encoded in the [RDF family of languages](https://en.wikipedia.org/wiki/Resource_Description_Framework) .
 
-Quick Links: 
+Quick Links:
 
 - Github: https://github.com/lambdamusic/ontospy
-- CheeseShop: https://pypi.python.org/pypi/ontospy 
+- CheeseShop: https://pypi.python.org/pypi/ontospy
 - Homepage: http://www.michelepasin.org/projects/ontospy
+
+Also:
+
 - Video: https://vimeo.com/169707591
-- Example documentation: http://www.michelepasin.org/support/ontospy-examples/index.html
-
-
-> Warning: This documentation is still in draft mode.
+- Sample outputs of `ontospy-viz`: http://www.michelepasin.org/support/ontospy-examples/index.html
 
 
 ## In a nutshell
 
 OntoSpy can be used either as an interactive command line interface (a
-[repl](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop>)) or as a Python package. 
+[repl](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop>)) or as a Python package.
 
-Calling the ``ontospy`` command from a terminal window launches a utility for scanning a knowledge model encoded in RDF (or any of its dialects e.g. RDFS, OWL or SKOS). For example, if you pass a valid graph URI (e.g. ``ontospy`` ``http://purl.org/spar/frbr``) then OntoSpy will attempt to extract and print out any ontology-related information contained in that graph.
+Calling the ``ontospy`` command from a terminal window launches a utility for scanning a knowledge model encoded in RDF (or any of its dialects e.g. RDFS, OWL or SKOS).
+
+For example, if you pass a valid graph URI e.g.
+```
+ontospy http://purl.org/spar/frbr
+```
+OntoSpy will attempt to extract and print out any ontology-related information contained in that graph.
 
 Many other options are available, in particular OntoSpy allows to load/save ontologies from/to a local repository so that they can be cached and quickly reloaded for inspection later on. All without leaving your terminal window!
 
+![OntospyVideo](./wiki/images/ontospyvideo.jpg)
 
 ## Is OntoSpy for me?
 
 Here are some reasons why you should use it:
 
-- You are developing a Python application that needs to extract schema information from an RDF, SKOS or OWL vocabulary. 
+- You are developing a Python application that needs to extract schema information from an RDF, SKOS or OWL vocabulary.
 - You have a bunch of RDF vocabularies you regularly need to interrogate, but do not want to load a full-blown ontology editor like Protege.
-- You need to quickly generate documentation for an ontology, either as simple html pages or via some more elaborate interactive visualization. 
+- You need to quickly generate documentation for an ontology, either as simple html pages or via some more elaborate interactive visualization.
 - You love the command line and would never leave it no matter what.
 
 > note: OntoSpy does not offer any ontology-editing features, nor it can be used to interrogate a triplestore.
@@ -40,7 +47,7 @@ Here are some reasons why you should use it:
 
 If used as a Python package, the basic workflow is the following: load a graph by instantiating the ``Ontospy`` class with a file containing RDFS, OWL or SKOS definitions; you get back an object that lets you interrogate the ontology. That's all!
 
-Let's take a look at the [Friend Of A Friend](http://semanticweb.org/wiki/FOAF) vocabulary. 
+Let's take a look at the [Friend Of A Friend](http://semanticweb.org/wiki/FOAF) vocabulary.
 
 	In [1]: import ontospy
 	INFO:rdflib:RDFLib Version: 4.2.0
@@ -60,7 +67,7 @@ Let's take a look at the [Friend Of A Friend](http://semanticweb.org/wiki/FOAF) 
 	----------
 
 	In [3]: model.classes
-	Out[3]: 
+	Out[3]:
 	[<Class *http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing*>,
 	 <Class *http://xmlns.com/foaf/0.1/Agent*>,
 	 <Class *http://xmlns.com/foaf/0.1/Document*>,
@@ -77,7 +84,7 @@ Let's take a look at the [Friend Of A Friend](http://semanticweb.org/wiki/FOAF) 
 	 <Class *http://xmlns.com/foaf/0.1/Project*>]
 
 	In [4]: model.properties
-	Out[4]: 
+	Out[4]:
 	[<Property *http://xmlns.com/foaf/0.1/account*>,
 	 <Property *http://xmlns.com/foaf/0.1/accountName*>,
 	 <Property *http://xmlns.com/foaf/0.1/accountServiceHomepage*>,
@@ -109,7 +116,7 @@ Let's take a look at the [Friend Of A Friend](http://semanticweb.org/wiki/FOAF) 
 
 
 	In [6]: model.toplayer
-	Out[6]: 
+	Out[6]:
 	[<Class *http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing*>,
 	 <Class *http://xmlns.com/foaf/0.1/Agent*>,
 	 <Class *http://xmlns.com/foaf/0.1/Document*>,
@@ -118,7 +125,7 @@ Let's take a look at the [Friend Of A Friend](http://semanticweb.org/wiki/FOAF) 
 	 <Class *http://xmlns.com/foaf/0.1/Project*>]
 
 	In [7]: model.getClass("document")
-	Out[7]: 
+	Out[7]:
 	[<Class *http://xmlns.com/foaf/0.1/Document*>,
 	 <Class *http://xmlns.com/foaf/0.1/PersonalProfileDocument*>]
 
@@ -148,6 +155,6 @@ Let's take a look at the [Friend Of A Friend](http://semanticweb.org/wiki/FOAF) 
 	Out[10]: []
 
 	In [11]: a_class.children()
-	Out[11]: 
+	Out[11]:
 	[<Class *http://xmlns.com/foaf/0.1/Image*>,
 	 <Class *http://xmlns.com/foaf/0.1/PersonalProfileDocument*>]
