@@ -1,6 +1,6 @@
-## Welcome to OntoSpy's documentation!
+## Welcome to Ontospy's documentation!
 
-OntoSpy is a lightweight Python library and command line tool for inspecting and visualizing vocabularies encoded in the [RDF family of languages](https://en.wikipedia.org/wiki/Resource_Description_Framework) .
+Ontospy is a lightweight Python library and command line tool for inspecting and visualizing vocabularies encoded in the [RDF family of languages](https://en.wikipedia.org/wiki/Resource_Description_Framework) .
 
 Quick Links:
 
@@ -16,7 +16,7 @@ Also:
 
 ## In a nutshell
 
-OntoSpy can be used either as an interactive command line interface (a
+Ontospy can be used either as an interactive command line interface (a
 [repl](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop>)) or as a Python package.
 
 Calling the ``ontospy`` command from a terminal window launches a utility for scanning a knowledge model encoded in RDF (or any of its dialects e.g. RDFS, OWL or SKOS).
@@ -25,13 +25,13 @@ For example, if you pass a valid graph URI e.g.
 ```
 ontospy http://purl.org/spar/frbr
 ```
-OntoSpy will attempt to extract and print out any ontology-related information contained in that graph.
+Ontospy will attempt to extract and print out any ontology-related information contained in that graph.
 
-Many other options are available, in particular OntoSpy allows to load/save ontologies from/to a local repository so that they can be cached and quickly reloaded for inspection later on. All without leaving your terminal window!
+Many other options are available, in particular Ontospy allows to load/save ontologies from/to a local repository so that they can be cached and quickly reloaded for inspection later on. All without leaving your terminal window!
 
 [![OntospyVideo](./wiki/images/ontospyvideo.jpg)](https://vimeo.com/169707591)
 
-## Is OntoSpy for me?
+## Is Ontospy for me?
 
 Here are some reasons why you should use it:
 
@@ -40,7 +40,7 @@ Here are some reasons why you should use it:
 - You need to quickly generate documentation for an ontology, either as simple html pages or via some more elaborate interactive visualization.
 - You love the command line and would never leave it no matter what.
 
-> note: OntoSpy does not offer any ontology-editing features, nor it can be used to interrogate a triplestore.
+> note: Ontospy does not offer any ontology-editing features, nor it can be used to interrogate a triplestore.
 
 
 ## Quick example
