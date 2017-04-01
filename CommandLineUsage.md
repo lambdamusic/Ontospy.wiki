@@ -2,9 +2,9 @@ This page shows how to use Ontospy from the command line.
 
 These are the commands available:
 
-- `ontospy`: used to launch the OntoSpy parser.
-- `ontospy-shell`: used to launch the OntoSpy command line interface.
-- `ontospy-viz`: used to the launch the OntoSpy visualization library.
+- `ontospy`: used to launch the Ontospy parser.
+- `ontospy-shell`: used to launch the Ontospy command line interface.
+- `ontospy-viz`: used to the launch the Ontospy visualization library.
 
 
 > Note
@@ -159,7 +159,7 @@ Time:      3.42s
 > ontospy-shell -h
 Usage: ontospy-shell [OPTIONS] [SOURCE]...
 
-  This application launches the OntoSpy interactive shell.
+  This application launches the Ontospy interactive shell.
 
   Note: if a local path or URI of an RDF model is provided, that gets loaded
   into the shell by default. E.g.:
