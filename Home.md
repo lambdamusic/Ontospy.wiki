@@ -19,17 +19,6 @@ Many other options are available, in particular Ontospy allows to load/save onto
 
 [![OntospyVideo](./wiki/images/ontospyvideo.jpg)](https://vimeo.com/169707591)
 
-## Is Ontospy for me?
-
-Here are some reasons why you should use it:
-
-- You are developing a Python application that needs to extract schema information from an RDF, SKOS or OWL vocabulary.
-- You have a bunch of RDF vocabularies you regularly need to interrogate, but do not want to load a full-blown ontology editor like Protege.
-- You need to quickly generate documentation for an ontology, either as simple html pages or via some more elaborate interactive visualization.
-- You love the command line and would never leave it no matter what.
-
-> note: Ontospy does not offer any ontology-editing features, nor it can be used to interrogate a triplestore.
-
 
 ## Quick example
 
@@ -146,6 +135,18 @@ Let's take a look at the [Friend Of A Friend](http://semanticweb.org/wiki/FOAF) 
 	Out[11]:
 	[<Class *http://xmlns.com/foaf/0.1/Image*>,
 	 <Class *http://xmlns.com/foaf/0.1/PersonalProfileDocument*>]
+
+## Is Ontospy for me?
+
+Here are some reasons why you should use it:
+
+- You are developing a Python application that needs to extract schema information from an RDF, SKOS or OWL vocabulary.
+- You have a bunch of RDF vocabularies you regularly need to interrogate, but do not want to load a full-blown ontology editor like Protege.
+- You need to quickly generate documentation for an ontology, either as simple html pages or via some more elaborate interactive visualization.
+- You love the command line and would never leave it no matter what.
+
+> note: Ontospy does not offer any ontology-editing features, nor it can be used to interrogate a triplestore.
+
 
 ## Quick Links:
 
