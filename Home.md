@@ -2,18 +2,6 @@
 
 Ontospy is a lightweight Python library and command line tool for inspecting and visualizing vocabularies encoded in the [RDF family of languages](https://en.wikipedia.org/wiki/Resource_Description_Framework) .
 
-Quick Links:
-
-- Github: https://github.com/lambdamusic/ontospy
-- CheeseShop: https://pypi.python.org/pypi/ontospy
-- Homepage: http://www.michelepasin.org/projects/ontospy
-
-Also:
-
-- Video: https://vimeo.com/169707591
-- Sample outputs of `ontospy-viz`: http://www.michelepasin.org/support/ontospy-examples/index.html
-
-
 ## In a nutshell
 
 Ontospy can be used either as an interactive command line interface (a
@@ -158,3 +146,16 @@ Let's take a look at the [Friend Of A Friend](http://semanticweb.org/wiki/FOAF) 
 	Out[11]:
 	[<Class *http://xmlns.com/foaf/0.1/Image*>,
 	 <Class *http://xmlns.com/foaf/0.1/PersonalProfileDocument*>]
+
+## Quick Links:
+
+- Github: https://github.com/lambdamusic/ontospy
+- CheeseShop: https://pypi.python.org/pypi/ontospy
+- Homepage: http://www.michelepasin.org/projects/ontospy
+
+Also:
+
+- Video: https://vimeo.com/169707591
+- Sample outputs of `ontospy-viz`: http://www.michelepasin.org/support/ontospy-examples/index.html
+
+
