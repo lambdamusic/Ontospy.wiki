@@ -142,7 +142,7 @@ Here are some reasons why you should use it:
 
 - You are developing a Python application that needs to extract schema information from an RDF, SKOS or OWL vocabulary.
 - You have a bunch of RDF vocabularies you regularly need to interrogate, but do not want to load a full-blown ontology editor like Protege.
-- You need to quickly generate documentation for an ontology, either as simple html pages or via some more elaborate interactive visualization.
+- You need to quickly generate documentation for an ontology, either as simple html pages or via some more elaborate interactive visualization (UPDATE: check out the [OntoDocs](https://github.com/lambdamusic/Ontodocs) library for this!).
 - You love the command line and would never leave it no matter what.
 
 > note: Ontospy does not offer any ontology-editing features, nor it can be used to interrogate a triplestore.
@@ -157,6 +157,9 @@ Here are some reasons why you should use it:
 Also:
 
 - Video: https://vimeo.com/169707591
-- Sample outputs of `ontospy-viz`: http://www.michelepasin.org/support/ontospy-examples/index.html
+
+## Generating ontology documentation
+
+- Check out the [OntoDocs](https://github.com/lambdamusic/Ontodocs) library which builds on OntoSpy and permits to quickly generate documentation like [this](http://www.michelepasin.org/support/ontospy-examples/index.html)
 
 
