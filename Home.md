@@ -2,7 +2,9 @@
 
 Ontospy is a lightweight Python library and command line tool for inspecting vocabularies encoded in the [RDF family of languages](https://en.wikipedia.org/wiki/Resource_Description_Framework) .
 
-> Note: as of version 1.8, Ontospy includes only the core Python API for manipulating ontologies - all the visualization functionalities have been moved to the [OntoDocs](https://github.com/lambdamusic/Ontodocs) library.
+> Note [1]: as of version 1.9.4, some parts of this documentation are slightly out of date. Sorry we're working on it!
+
+> Note [2]: as of version 1.8, Ontospy includes only the core Python API for manipulating ontologies - all the visualization functionalities have been moved to the [OntoDocs](https://github.com/lambdamusic/Ontodocs) library.
 
 ## In a nutshell
 
